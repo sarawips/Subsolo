@@ -196,6 +196,13 @@ nav {
       }
     }
 
+    nav .logo {
+      height: 30px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+      margin-right: auto;
+    }
 
 /* =========================================================
    Hero / apresentação
@@ -1012,4 +1019,13 @@ footer.end {
       font-size: 26px;
       color: var(--ink);
       margin-right: auto
+    }
+
+    footer.end .logo-footer {
+      height: 35px;
+      width: auto;
+      max-width: 180px;
+      object-fit: contain;
+      display: block;
+      margin-right: auto;
     }
