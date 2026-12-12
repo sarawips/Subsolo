@@ -198,9 +198,9 @@ nav {
 
     nav .wrap > .logo {
       display: block;
-      width: 180px;
+      width: 178px;
       height: 38px;
-      max-width: 180px;
+      max-width: 178px;
       object-fit: contain;
       object-position: left center;
       flex-shrink: 0;
