@@ -196,23 +196,15 @@ nav {
       }
     }
 
-    nav .logo-link {
-      display: flex;
-      align-items: center;
-      justify-content: flex-start;
-      width: 180px;
-      height: 38px;
-      flex: 0 0 180px;
-      margin-right: auto;
-    }
-
-    nav .logo-link .logo {
+    nav .wrap > .logo {
       display: block;
       width: 180px;
       height: 38px;
       max-width: 180px;
       object-fit: contain;
       object-position: left center;
+      flex-shrink: 0;
+      margin-right: auto;
     }
 
 /* =========================================================
