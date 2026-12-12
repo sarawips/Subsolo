@@ -196,11 +196,14 @@ nav {
       }
     }
 
-    nav .logo {
-      height: 30px;
-      width: auto;
-      object-fit: contain;
+    nav .wrap > .logo {
       display: block;
+      width: 180px;
+      height: 38px;
+      max-width: 180px;
+      object-fit: contain;
+      object-position: left center;
+      flex-shrink: 0;
       margin-right: auto;
     }
 
@@ -1022,9 +1025,8 @@ footer.end {
     }
 
     footer.end .logo-footer {
-      height: 35px;
-      width: auto;
-      max-width: 180px;
+      width: 155px;
+      height: 40px;
       object-fit: contain;
       display: block;
       margin-right: auto;
