@@ -7,9 +7,9 @@
 
     // Repertório: filtros e renderização
     const rep = {
-      "Rock nacional": ["Pitty", "Capital Inicial", "Charlie Brown Jr.", "Raimundos", "Titãs", "Legião Urbana", "Paralamas do Sucesso", "Barão Vermelho", "Cazuza", "NX Zero"],
-      "Rock internacional": ["Rage Against the Machine", "Metallica", "Aerosmith", "Bon Jovi", "Scorpions"],
-      "Pop e MPB": ["Vanessa da Mata", "Cássia Eller", "Tim Maia", "Roupa Nova", "Adele"]
+      "Rock nacional": ["Pitty", "Charlie Brown Jr.", "Barão Vermelho", "Legião Urbana", "Paralamas do Sucesso", "Cazuza", "Raimundos", "Titãs", "Capital Inicial", "NX Zero"],
+      "Pop e MPB": ["Vanessa da Mata", "Cássia Eller", "Tim Maia", "Roupa Nova", "Adele"],
+      "Rock internacional": ["Rage Against the Machine", "System Of A Down", "Black Sabbath", "Metallica", "Aerosmith", "Bon Jovi", "Scorpions"]
     };
     const repCats = ["Tudo", ...Object.keys(rep)]; let repSel = "Tudo";
     const repChips = document.getElementById('repChips'), arts = document.getElementById('arts');
