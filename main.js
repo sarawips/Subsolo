@@ -22,10 +22,18 @@
 
     // Shows e galeria: filtros, lightbox e navegação
     const shows = [
-      ["ifmgc", "Escolas", "IFMG Congonhas"], ["kurumin", "Festival", "Festival Kurumin"], ["bar", "Bares e clubes", "Lot 60"], ["bar2", "Bares e clubes", "Mar D'morros"],
-      ["casa", "Bares e clubes", "Clube Dom Pedro II"], ["palco1", "Festival", "Festa de Santa Rita"],
-      ["nazare", "Festival", "Nazaré Rock Festival"], ["rita1", "Festival", "Rock in Rita"],
-      ["rep1", "Bares e clubes", "República Refugiados"], ["ifmg", "Escolas", "IFMG Ouro Branco"]];
+      ["vivace", "Escolas", "Escola de Música Vivace"],
+      ["palco1", "Festival", "Festa de Santa Rita"],
+      ["casa", "Bares e clubes", "Clube Dom Pedro II"],
+      ["bar", "Bares e clubes", "Lot 60"],
+      ["nazare", "Festival", "Nazaré Rock Festival"],
+      ["rita1", "Festival", "Rock in Rita"],
+      ["rep1", "Bares e clubes", "República Refugiados"],
+      ["bar2", "Bares e clubes", "Mar D'morros"],
+      ["kurumin", "Festival", "Festival Kurumin"],
+      ["ifmg", "Escolas", "IFMG Ouro Branco"],
+      ["ifmgc", "Escolas", "IFMG Congonhas"]
+    ];
     const cities = ["Todos", "Festival", "Bares e clubes", "Escolas"]; let city = "Todos", view = [], cur = 0;
     const cityChips = document.getElementById('cityChips'), gal = document.getElementById('gal');
     function drawGal() {
