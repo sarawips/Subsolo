@@ -86,9 +86,14 @@
       const player = document.getElementById('youtube-player');
       const t = document.getElementById('vdt');
       const youtubeVideos = {
-        razoes: 'yG7Z1Bw0bDE',
-        killing: 'E-DwqqUre-U',
-        equalize: '6VxMrSgeRLQ'
+        killing: "E-DwqqUre-U",
+        equalize: "6VxMrSgeRLQ",
+        toxicity: "g_0Uzl0naxE",
+        dreamon: "3MAFHsrvufw",
+        razoes: "yG7Z1Bw0bDE",
+        estante: "IDjxUFaivFI",
+        mascara: "atp_8vSFg8w",
+        malandragem: "Dyachv4a-_w"
       };
 
       function limparPlayer() {
@@ -155,9 +160,14 @@
       let lw = 0; new ResizeObserver(() => { if (sc.clientWidth !== lw) { lw = sc.clientWidth; setup() } }).observe(sc); setup()
     });
     const youtubeVideos = {
-      razoes: "yG7Z1Bw0bDE",
       killing: "E-DwqqUre-U",
-      equalize: "6VxMrSgeRLQ"
+      equalize: "6VxMrSgeRLQ",
+      toxicity: "g_0Uzl0naxE",
+      dreamon: "3MAFHsrvufw",
+      razoes: "yG7Z1Bw0bDE",
+      estante: "IDjxUFaivFI",
+      mascara: "atp_8vSFg8w",
+      malandragem: "Dyachv4a-_w"
     };
     document.addEventListener('play', e => { for (const v of document.querySelectorAll('video')) if (v !== e.target) v.pause() }, true);
     document.getElementById('copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(out.textContent); st.textContent = "Mensagem copiada." } catch (err) { st.textContent = "Não deu para copiar: selecione o texto e copie manualmente." } });
