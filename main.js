@@ -29,6 +29,8 @@
       ["nazare", "Festival", "Nazaré Rock Festival"],
       ["rita1", "Festival", "Rock in Rita"],
       ["rep1", "Bares e clubes", "República Refugiados"],
+      ["unipac", "Escolas", "Unipac Lafaiete"],
+      ["walnut", "Bares e clubes", "Cervejaria Walnut"],
       ["bar2", "Bares e clubes", "Mar D'morros"],
       ["kurumin", "Festival", "Festival Kurumin"],
       ["ifmg", "Escolas", "IFMG Ouro Branco"],
