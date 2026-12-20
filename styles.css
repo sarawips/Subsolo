@@ -161,7 +161,7 @@ nav {
       align-items: center;
       gap: 6px 18px;
       flex-wrap: wrap;
-      padding: 10px max(5vw, 16px)
+      padding: 4px max(5vw, 16px)
     }
 
     nav b {
@@ -196,7 +196,7 @@ nav {
       }
     }
 
-    nav .wrap > .logo {
+    nav .wrap .logo {
       display: block;
       width: 178px;
       height: 38px;
@@ -205,6 +205,17 @@ nav {
       object-position: left center;
       flex-shrink: 0;
       margin-right: auto;
+    }
+
+    nav .logo-link {
+      display: flex;
+      align-items: center;
+      margin-right: auto;
+      flex-shrink: 0;
+    }
+
+    nav .wrap > .logo {
+      margin-right: 0;
     }
 
 /* =========================================================
@@ -1025,10 +1036,11 @@ nav {
 /* =========================================================
    Ajustes finais
    ========================================================= */
-footer.end {
+    footer.end {
       border-top: 1px solid var(--line);
       padding: 28px max(5vw, 16px);
-      color: var(--mute)
+      color: var(--mute);
+      position: relative
     }
 
     footer.end .wrap {
@@ -1052,4 +1064,13 @@ footer.end {
       object-fit: contain;
       display: block;
       margin-right: auto;
+    }
+
+    .footer-image {
+      position: absolute;
+      right: 5px;
+      bottom: 35px;
+      width: 20px;
+      height: auto;
+      object-fit: contain;
     }
