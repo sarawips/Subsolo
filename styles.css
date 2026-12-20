@@ -214,44 +214,31 @@
 
     @media (max-width: 600px) {
       nav .wrap {
-        display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        display: flex;
+        flex-wrap: nowrap;
         align-items: center;
-        gap: 8px 4px;
-        padding: 8px 12px;
+        justify-content: space-between;
+        padding: 8px 16px;
+        gap: 10px;
       }
 
-      nav .wrap > a.logo-link {
-        grid-column: 1 / 4;
-        grid-row: 1;
-        margin: 0;
-        justify-self: start;
-      }
-
-      nav .wrap > a.logo-link img.logo {
+      nav .wrap .logo {
+        display: block;
         width: 115px;
         height: 32px;
-        max-width: 115px;
-        margin: 0;
+        margin-right: auto;
+        flex-shrink: 0;
+      }
+
+      nav .wrap > a:not(.cta):not(.logo-link) {
+        display: none;
       }
 
       nav .wrap > a.cta {
-        grid-column: 4;
-        grid-row: 1;
-        justify-self: end;
-        font-size: 11px;
-        padding: 7px 8px;
-        white-space: nowrap;
-      }
-
-      nav .wrap > a:not(.logo-link):not(.cta) {
-        display: flex;
-        justify-content: center;
-        grid-row: 2;
-        font-size: 11px;
-        padding: 7px 0;
-        white-space: nowrap;
-        min-width: 0;
+        display: inline-flex;
+        flex-shrink: 0;
+        font-size: 13px;
+        padding: 8px 12px;
       }
     }
 
