@@ -216,39 +216,31 @@ nav {
       nav .wrap {
         display: flex;
         flex-wrap: wrap;
-        justify-content: space-between;
         align-items: center;
-        gap: 8px 5px;
-        padding: 8px 12px;
+        justify-content: space-between;
+        gap: 10px 6px;
+        padding: 10px 12px;
       }
 
-      nav .logo-link {
-        order: 1;
-        width: auto;
+      nav .logo {
+        width: 115px;
+        height: 32px;
         margin-right: auto;
         flex-shrink: 0;
       }
 
-      nav .wrap .logo {
-        width: 115px;
-        height: 32px;
-      }
-
       nav a.cta {
-        order: 1;
-        font-size: 12px;
-        padding: 7px 10px;
+        font-size: 13px;
+        padding: 8px 12px;
         flex-shrink: 0;
       }
 
-      nav .wrap > a:not(.logo-link):not(.cta) {
-        order: 2;
+      nav .wrap > a:not(.cta) {
         display: inline-flex;
         flex: 1 1 0;
         justify-content: center;
-        min-width: 0;
-        font-size: 12px;
-        padding: 7px 0;
+        font-size: 13px;
+        padding: 8px 0;
         white-space: nowrap;
       }
     }
