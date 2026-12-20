@@ -214,49 +214,39 @@ nav {
 
     @media(max-width:600px) {
       nav .wrap {
-        display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        display: flex;
+        flex-wrap: wrap;
         align-items: center;
-        gap: 8px 4px;
-        padding: 10px 12px;
+        justify-content: space-between;
+        gap: 8px 5px;
+        padding: 8px 12px;
       }
 
-      nav .wrap > img.logo {
-        grid-column: 1 / 4;
-        grid-row: 1;
+      nav .logo-link {
+        order: 0;
+        width: auto;
+        margin-right: auto;
+        flex: 0 0 auto;
+      }
+
+      nav .wrap .logo {
         width: 115px;
         height: 32px;
-        margin: 0;
       }
 
-      nav .wrap > a:nth-of-type(5) {
-        grid-column: 4;
-        grid-row: 1;
-        justify-self: end;
+      nav .wrap > a.cta {
+        order: 0;
+        flex: 0 0 auto;
         font-size: 12px;
-        padding: 7px 9px;
+        padding: 7px 10px;
       }
 
-      nav .wrap > a:nth-of-type(1) {
-        grid-column: 1;
-      }
-
-      nav .wrap > a:nth-of-type(2) {
-        grid-column: 2;
-      }
-
-      nav .wrap > a:nth-of-type(3) {
-        grid-column: 3;
-      }
-
-      nav .wrap > a:nth-of-type(4) {
-        grid-column: 4;
-      }
-
-      nav .wrap > a:not(.cta) {
-        grid-row: 2;
-        display: flex;
+      nav .wrap > a:not(.logo-link):not(.cta) {
+        order: 1;
+        display: inline-flex;
+        flex: 1 1 0;
         justify-content: center;
+        min-width: 0;
         font-size: 12px;
         padding: 7px 0;
         white-space: nowrap;
