@@ -147,7 +147,7 @@
 /* =========================================================
    Navegação
    ========================================================= */
-nav {
+    nav {
       position: sticky;
       top: 0;
       z-index: 5;
@@ -218,29 +218,36 @@ nav {
         flex-wrap: wrap;
         align-items: center;
         justify-content: space-between;
-        gap: 8px 4px;
+        gap: 8px 5px;
         padding: 8px 12px;
       }
 
-      nav .wrap > img.logo {
+      nav .wrap > a.logo-link {
         order: 0;
+        flex: 0 0 auto;
+        width: auto;
+        margin-right: auto;
+      }
+
+      nav .wrap > a.logo-link .logo {
         width: 115px;
         height: 32px;
-        margin-right: auto;
-        flex-shrink: 0;
+        max-width: 115px;
+        margin-right: 0;
       }
 
       nav .wrap > a.cta {
         order: 0;
         flex: 0 0 auto;
+        margin-left: 0;
         font-size: 12px;
         padding: 7px 10px;
       }
 
-      nav .wrap > a:not(.cta) {
-        display: inline-flex;
+      nav .wrap > a:not(.logo-link):not(.cta) {
         order: 1;
-        flex: 1 1 20%;
+        display: inline-flex;
+        flex: 1 1 0;
         justify-content: center;
         min-width: 0;
         font-size: 11px;
