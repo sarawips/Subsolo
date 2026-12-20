@@ -214,45 +214,44 @@
 
     @media (max-width: 600px) {
       nav .wrap {
-        display: flex;
-        flex-wrap: wrap;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
         align-items: center;
-        justify-content: space-between;
-        gap: 8px 5px;
+        gap: 8px 4px;
         padding: 8px 12px;
       }
 
       nav .wrap > a.logo-link {
-        order: 0;
-        flex: 0 0 auto;
-        width: auto;
-        margin-right: auto;
+        grid-column: 1 / 4;
+        grid-row: 1;
+        margin: 0;
+        justify-self: start;
       }
 
-      nav .wrap > a.logo-link .logo {
+      nav .wrap > a.logo-link img.logo {
         width: 115px;
         height: 32px;
         max-width: 115px;
-        margin-right: 0;
+        margin: 0;
       }
 
       nav .wrap > a.cta {
-        order: 0;
-        flex: 0 0 auto;
-        margin-left: 0;
-        font-size: 12px;
-        padding: 7px 10px;
+        grid-column: 4;
+        grid-row: 1;
+        justify-self: end;
+        font-size: 11px;
+        padding: 7px 8px;
+        white-space: nowrap;
       }
 
       nav .wrap > a:not(.logo-link):not(.cta) {
-        order: 1;
-        display: inline-flex;
-        flex: 1 1 0;
+        display: flex;
         justify-content: center;
-        min-width: 0;
+        grid-row: 2;
         font-size: 11px;
         padding: 7px 0;
         white-space: nowrap;
+        min-width: 0;
       }
     }
 
