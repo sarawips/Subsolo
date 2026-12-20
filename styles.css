@@ -212,26 +212,22 @@ nav {
       margin-right: 0;
     }
 
-    @media(max-width:600px) {
+    @media (max-width: 600px) {
       nav .wrap {
         display: flex;
         flex-wrap: wrap;
         align-items: center;
         justify-content: space-between;
-        gap: 8px 5px;
+        gap: 8px 4px;
         padding: 8px 12px;
       }
 
-      nav .logo-link {
+      nav .wrap > img.logo {
         order: 0;
-        width: auto;
-        margin-right: auto;
-        flex: 0 0 auto;
-      }
-
-      nav .wrap .logo {
         width: 115px;
         height: 32px;
+        margin-right: auto;
+        flex-shrink: 0;
       }
 
       nav .wrap > a.cta {
@@ -241,13 +237,13 @@ nav {
         padding: 7px 10px;
       }
 
-      nav .wrap > a:not(.logo-link):not(.cta) {
-        order: 1;
+      nav .wrap > a:not(.cta) {
         display: inline-flex;
-        flex: 1 1 0;
+        order: 1;
+        flex: 1 1 20%;
         justify-content: center;
         min-width: 0;
-        font-size: 12px;
+        font-size: 11px;
         padding: 7px 0;
         white-space: nowrap;
       }
