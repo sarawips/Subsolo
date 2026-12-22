@@ -100,6 +100,7 @@
         equalize: "6VxMrSgeRLQ",
         toxicity: "g_0Uzl0naxE",
         dreamon: "3MAFHsrvufw",
+        chip: "sujfwpAto2A",
         razoes: "yG7Z1Bw0bDE",
         estante: "IDjxUFaivFI",
         mascara: "atp_8vSFg8w",
@@ -131,7 +132,7 @@
           video.playsInline = true;
           video.src = `vid/${b.dataset.v}.mp4`;
           player.appendChild(video);
-          video.play().catch(() => {});
+          video.play().catch(() => { });
         }
         t.textContent = b.dataset.t;
         d.showModal();
@@ -174,6 +175,7 @@
       equalize: "6VxMrSgeRLQ",
       toxicity: "g_0Uzl0naxE",
       dreamon: "3MAFHsrvufw",
+      chip: "sujfwpAto2A",
       razoes: "yG7Z1Bw0bDE",
       estante: "IDjxUFaivFI",
       mascara: "atp_8vSFg8w",

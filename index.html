@@ -17,10 +17,11 @@
     href="https://fonts.googleapis.com/css2?family=Anton&family=Rubik+Dirt&family=Archivo:wght@400;600;800&display=swap"
     rel="stylesheet">
   <link rel="icon" type="image/png" href="img/favicon.png">
-  <link rel="stylesheet" href="styles.css?v=20261220">
+  <link rel="stylesheet" href="styles.css?v=20261222">
 </head>
 
-<body id="inicio"><nav>
+<body id="inicio">
+  <nav>
     <div class="wrap">
       <a href="#inicio" class="logo-link">
         <img src="img/logo.png" alt="SUBSOLO" class="logo">
@@ -31,7 +32,8 @@
       <a href="#videos">Vídeos</a>
       <a class="cta" href="#contratar">Contratar</a>
     </div>
-  </nav><header class="band hero">
+  </nav>
+  <header class="band hero">
     <div class="wrap">
       <h1 id="titulo">SUBSOLO</h1>
       <div>
@@ -46,7 +48,8 @@
       <figure class="hero-ph"><img src="img/hero.jpg" alt="Subsolo no palco, com o nome da banda no telão"
           fetchpriority="high"></figure>
     </div>
-  </header><section class="band" id="banda">
+  </header>
+  <section class="band" id="banda">
     <div class="wrap">
       <h2>A banda</h2>
       <div class="crew">
@@ -84,13 +87,15 @@
           </span></button>
       </div>
     </div>
-  </section><section class="band" id="repertorio">
+  </section>
+  <section class="band" id="repertorio">
     <div class="wrap">
       <h2>Repertório</h2>
       <div class="chips" id="repChips"></div>
       <div class="arts" id="arts"></div>
     </div>
-  </section><section class="band" id="shows">
+  </section>
+  <section class="band" id="shows">
     <div class="wrap">
       <h2>Onde já tocamos</h2>
       <div class="chips" id="cityChips"></div>
@@ -105,7 +110,8 @@
       <footer><b id="lbCap"></b><button class="btn" id="prev" aria-label="Foto anterior">←</button><button class="btn"
           id="next" aria-label="Próxima foto">→</button><button class="btn fill" id="close">Fechar</button></footer>
     </div>
-  </dialog><section class="band" id="videos">
+  </dialog>
+  <section class="band" id="videos">
     <div class="wrap">
       <h2>Portfólio</h2>
       <div class="vgrid">
@@ -118,31 +124,35 @@
       </div>
       <div class="hs" id="vt" hidden><button class="ar l" aria-label="Voltar">‹</button>
         <div class="vtiles">
-          <button class="vt" data-v="killing" data-t="Killing in the Name"><img src="vid/killing.jpg?v=20261218" alt=""
+          <button class="vt" data-v="killing" data-t="Killing in the Name"><img src="vid/killing.jpg?v=20261222" alt=""
               loading="lazy"><span>Killing in the Name</span></button>
-          <button class="vt" data-v="equalize" data-t="Equalize"><img src="vid/equalize.jpg?v=20261218" alt=""
+          <button class="vt" data-v="equalize" data-t="Equalize"><img src="vid/equalize.jpg?v=20261222" alt=""
               loading="lazy"><span>Equalize</span></button>
-          <button class="vt" data-v="toxicity" data-t="Toxicity"><img src="vid/toxicity.jpg?v=20261218" alt=""
+          <button class="vt" data-v="toxicity" data-t="Toxicity"><img src="vid/toxicity.jpg?v=20261222" alt=""
               loading="lazy"><span>Toxicity</span></button>
-          <button class="vt" data-v="dreamon" data-t="Dream On"><img src="vid/dreamon.jpg?v=20261218" alt=""
+          <button class="vt" data-v="dreamon" data-t="Dream On"><img src="vid/dreamon.jpg?v=20261222" alt=""
               loading="lazy"><span>Dream On</span></button>
-          <button class="vt" data-v="razoes" data-t="Razões e Emoções"><img src="vid/razoes.jpg?v=20261218" alt=""
+          <button class="vt" data-v="chip" data-t="Admirável Chip Novo"><img src="vid/chip.jpg?v=20261222" alt=""
+              loading="lazy"><span>Admirável Chip Novo</span></button>
+          <button class="vt" data-v="razoes" data-t="Razões e Emoções"><img src="vid/razoes.jpg?v=20261222" alt=""
               loading="lazy"><span>Razões e Emoções</span></button>
-          <button class="vt" data-v="estante" data-t="Na Sua Estante"><img src="vid/estante.jpg?v=20261218" alt=""
+          <button class="vt" data-v="estante" data-t="Na Sua Estante"><img src="vid/estante.jpg?v=20261222" alt=""
               loading="lazy"><span>Na Sua Estante</span></button>
-          <button class="vt" data-v="mascara" data-t="Máscara"><img src="vid/mascara.jpg?v=20261218" alt=""
+          <button class="vt" data-v="mascara" data-t="Máscara"><img src="vid/mascara.jpg?v=20261222" alt=""
               loading="lazy"><span>Máscara</span></button>
-          <button class="vt" data-v="malandragem" data-t="Malandragem"><img src="vid/malandragem.jpg?v=20261218" alt=""
+          <button class="vt" data-v="malandragem" data-t="Malandragem"><img src="vid/malandragem.jpg?v=20261222" alt=""
               loading="lazy"><span>Malandragem</span></button>
         </div><button class="ar r" aria-label="Avançar">›</button>
       </div>
       <dialog id="vd">
-        <div class="vbox"><div id="youtube-player"></div>
+        <div class="vbox">
+          <div id="youtube-player"></div>
           <footer><b id="vdt"></b><button class="btn fill" id="vdc">Fechar</button></footer>
         </div>
       </dialog>
     </div>
-  </section><section class="band" id="contratar">
+  </section>
+  <section class="band" id="contratar">
     <div class="wrap">
       <h2>Leve a Subsolo para o seu evento!</h2>
       <div class="hire">
@@ -176,14 +186,16 @@
         </div>
       </div>
     </div>
-  </section><footer class="end">
+  </section>
+  <footer class="end">
     <div class="wrap">
-        <img src="img/logo.png" alt="Subsolo" class="logo-footer"><a href="https://www.instagram.com/_bandasubsolo/"
+      <img src="img/logo.png" alt="Subsolo" class="logo-footer"><a href="https://www.instagram.com/_bandasubsolo/"
         style="color:var(--ink)">Instagram @_bandasubsolo</a><span>WhatsApp +55 31 99678-4868</span><a
-        href="mailto:subsolo6767@gmail.com" style="color:var(--ink)">subsolo6767@gmail.com</a></div>
-        <img src="img/subsolo67.jpg" alt="" class="footer-image">
+        href="mailto:subsolo6767@gmail.com" style="color:var(--ink)">subsolo6767@gmail.com</a>
+    </div>
+    <img src="img/subsolo67.jpg" alt="" class="footer-image">
   </footer>
-  <script src="main.js?v=20261219" defer></script>
+  <script src="main.js?v=20261222" defer></script>
 </body>
 
 </html>
